@@ -120,6 +120,7 @@ def call_ollama(prompt: str) -> str:
         ],
         "stream": False,
         "think": False,  # Disable Qwen3 thinking mode for direct JSON output
+        "keep_alive": 0,
         "options": {
             "temperature": 0.1,
             "num_predict": 4096,
@@ -451,6 +452,7 @@ def _call_ollama_memory(prompt: str) -> str:
         ],
         "stream": False,
         "think": False,
+        "keep_alive": 0,
         "options": {
             "temperature": 0.2,
             "num_predict": 2048,

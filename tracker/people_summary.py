@@ -88,6 +88,7 @@ def _call_ollama(prompt: str, ollama_url: str, model: str) -> str:
             "model": model,
             "stream": False,
             "think": False,
+            "keep_alive": 0,
             "messages": [{"role": "user", "content": prompt}],
             "options": {"temperature": 0.3, "num_predict": 200},
         },
